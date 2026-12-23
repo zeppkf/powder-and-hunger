@@ -10,3 +10,10 @@ The defenders first. Per the founding doc: religion mostly absent — maybe a li
 
 ## Threads
 [[The Invasion]] · [[Swarm Design]] · [[Pillars]] · [[Design]]
+
+## Notes
+- [[The City Militia]]
+- [[The Powder Guild]]
+- [[The Ashen Chapel]]
+- [[The Harvest Wardens]]
+- [[The Free Companies]]

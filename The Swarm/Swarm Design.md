@@ -1,7 +1,7 @@
 ---
 title: "Swarm Design"
 tags:
-  - type/design
+  - type/swarm
 ---
 # Swarm Design
 The enemy is an original creation. Structure borrowed from the invasion documentary (phases, escalation, adaptation between waves); biology, names and look are ours.

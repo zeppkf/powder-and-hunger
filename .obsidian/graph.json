@@ -15,6 +15,27 @@
       }
     },
     {
+      "query": "tag:#type/swarm",
+      "color": {
+        "a": 1,
+        "rgb": 10642598
+      }
+    },
+    {
+      "query": "tag:#type/mechanic",
+      "color": {
+        "a": 1,
+        "rgb": 15254727
+      }
+    },
+    {
+      "query": "tag:#type/faction",
+      "color": {
+        "a": 1,
+        "rgb": 6987599
+      }
+    },
+    {
       "query": "tag:#type/reference",
       "color": {
         "a": 1,

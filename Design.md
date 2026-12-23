@@ -11,3 +11,15 @@ tags:
 
 ## Threads
 [[Pillars]] · [[The Invasion]] · [[Scale]] · [[Mechanics]] · [[The Swarm]]
+
+## Notes
+- [[Pillars]]
+- [[The Invasion]]
+- [[Scale]]
+- [[Phase One — Infiltration]]
+- [[Phase Two — Isolation]]
+- [[Phase Three — Assault]]
+- [[Win or Hold]]
+- [[The Map]]
+- [[Mood — Grimdark]]
+- [[Art Direction]]

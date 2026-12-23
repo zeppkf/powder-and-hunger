@@ -10,3 +10,14 @@ tags:
 
 ## Threads
 [[Supply]] · [[Defense in Depth]] · [[The Invasion]] · [[Design]]
+
+## Notes
+- [[Supply]]
+- [[Defense in Depth]]
+- [[Powder Economy]]
+- [[Pike and Shot]]
+- [[Trenches]]
+- [[Morale and Rout]]
+- [[Evacuation]]
+- [[Reinforcements]]
+- [[The Front Line]]

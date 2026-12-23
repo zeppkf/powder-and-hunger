@@ -1,7 +1,7 @@
 ---
 title: "Supply"
 tags:
-  - type/design
+  - type/mechanic
 ---
 # Supply
 "You have the powder. They have the hunger. The game is about which runs out first."

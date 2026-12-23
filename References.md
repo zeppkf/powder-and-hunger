@@ -11,3 +11,9 @@ Mood references (structure and feel only, never IP): Warhammer 40,000's grimdark
 
 ## Threads
 [[Invicta Part 1]] · [[Invicta Part 2]] · [[The Invasion]] · [[Scale]]
+
+## Notes
+- [[Invicta Part 1]]
+- [[Invicta Part 2]]
+- [[Trench Crusade — Mood Only]]
+- [[Warhammer 40K — Mood Only]]
