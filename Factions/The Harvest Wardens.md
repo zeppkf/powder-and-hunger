@@ -11,4 +11,4 @@ The granary keepers: seed grain, stores, the harvest calendar. In a siege the Wa
 Seed: the Wardens and the Guild are the valley's real government by week three.
 
 ## Threads
-[[Supply]] · [[Seedfall]] · [[Evacuation]]
+[[Factions]] · [[Supply]]

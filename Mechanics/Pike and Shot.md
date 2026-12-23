@@ -11,4 +11,4 @@ The core tactical marriage of the age: pike blocks hold the swarm off the guns; 
 Seed: formations are physical. A block is a place on the field, not a buff.
 
 ## Threads
-[[Powder Economy]] · [[The Front Line]] · [[The Big Ones]] · [[Morale and Rout]]
+[[Mechanics]] · [[The Big Ones]]

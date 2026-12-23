@@ -11,4 +11,4 @@ Fast, light, endless-feeling. Small bodies in huge numbers, meant to spend your 
 Seed: the first wave's job is not to win. It's to make you shoot.
 
 ## Threads
-[[Phase Three — Assault]] · [[Adaptation]] · [[Powder Economy]] · [[Invicta Part 2]]
+[[The Swarm]] · [[Powder Economy]]

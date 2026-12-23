@@ -11,4 +11,4 @@ One wide valley map, played at true size: villages, farms, forest, a river line,
 Seed: the map changes permanently. Burned farms stay burned.
 
 ## Threads
-[[Scale]] · [[The Invasion]] · [[Defense in Depth]] · [[Invicta Part 2]]
+[[Design]] · [[Scale]]

@@ -11,4 +11,4 @@ The millers of saltpeter and charcoal, keepers of the powder mills up the river.
 Seed: the Guild is a faction you negotiate with while the sky darkens.
 
 ## Threads
-[[Powder Economy]] · [[Supply]] · [[The Ashen Chapel]]
+[[Factions]] · [[Powder Economy]]

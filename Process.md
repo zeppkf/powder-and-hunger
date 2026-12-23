@@ -9,8 +9,4 @@ tags:
 - [[PLAYBOOK]] — the starter playbook (project-agnostic; lives at vault root)
 
 ## Threads
-[[Open Questions]] · [[PLAYBOOK]] · [[Home]]
-
-## Notes
-- [[Open Questions]]
-- [[Decisions Log]]
+[[Home]]

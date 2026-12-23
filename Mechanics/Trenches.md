@@ -11,4 +11,4 @@ Dug ground is the poor army's castle. Trenches, stakes, ditches and flooded cuts
 Seed: digging takes men and days; the swarm does not let you dig in peace.
 
 ## Threads
-[[Defense in Depth]] · [[The Front Line]] · [[Invicta Part 1]] · [[Phase Two — Isolation]]
+[[Mechanics]] · [[Defense in Depth]]

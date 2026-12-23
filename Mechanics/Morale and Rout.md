@@ -11,4 +11,4 @@ Men break before lines do. A unit that has watched the Big Ones come through the
 Seed: routs cascade — one running company can take the depot road with it. Officers, drums, and the Chapel exist to hold this number up.
 
 ## Threads
-[[Pike and Shot]] · [[The Front Line]] · [[The Ashen Chapel]] · [[The City Militia]]
+[[Mechanics]] · [[The Ashen Chapel]]

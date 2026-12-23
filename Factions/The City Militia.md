@@ -11,4 +11,4 @@ The backbone: tradesmen and farm boys with pikes, a few guns, and everything to 
 Seed: militia quality is local — the village you fed defends harder than the village you taxed.
 
 ## Threads
-[[Reinforcements]] · [[Morale and Rout]] · [[Pike and Shot]]
+[[Factions]] · [[Reinforcements]]

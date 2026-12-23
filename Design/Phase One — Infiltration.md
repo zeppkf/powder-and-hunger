@@ -11,4 +11,4 @@ The invasion starts quiet. Scouts, spores, strange lights, livestock gone. Small
 Gameplay seed: patrols, rumors, small maps, cheap scares. What you kill here teaches it what to send later.
 
 ## Threads
-[[The Invasion]] · [[Swarm Design]] · [[Adaptation]] · [[Invicta Part 1]]
+[[Design]] · [[Seedfall]]

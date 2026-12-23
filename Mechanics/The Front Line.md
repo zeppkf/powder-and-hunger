@@ -11,4 +11,4 @@ Where the defense actually happens: a living line that bends, thins, gets plugge
 Seed: the front line is drawn by the player and paid for in Supply every single day it stands.
 
 ## Threads
-[[Defense in Depth]] · [[Trenches]] · [[Pike and Shot]] · [[Phase Three — Assault]]
+[[Mechanics]] · [[Phase Three — Assault]]

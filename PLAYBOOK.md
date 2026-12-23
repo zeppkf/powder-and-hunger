@@ -182,4 +182,4 @@ The dominant defect class on the reference project was not reasoning errors — 
 - [ ] First kill tests priced for every unproven direction before any full pass is scoped
 
 ## Threads
-[[Home]] · [[Process]] · [[Open Questions]] · [[FOUNDING]]
+[[Home]] · [[Process]]

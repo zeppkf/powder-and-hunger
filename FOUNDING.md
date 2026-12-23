@@ -86,4 +86,4 @@ gap-audit consult), and a README.
    reopen that call too?
 
 ## Threads
-[[Home]] · [[Pillars]] · [[The Invasion]] · [[PLAYBOOK]]
+[[Home]] · [[Pillars]]

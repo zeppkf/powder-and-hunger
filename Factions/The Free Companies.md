@@ -11,4 +11,4 @@ Mercenaries between wars, camped outside the law and available for coin. Profess
 Seed: the Companies can be outbid. Not by the swarm. By fear.
 
 ## Threads
-[[Reinforcements]] · [[The City Militia]] · [[Powder Economy]]
+[[Factions]] · [[Reinforcements]]

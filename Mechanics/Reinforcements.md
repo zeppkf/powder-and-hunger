@@ -11,4 +11,4 @@ Nobody is coming — except the valley itself. Farmhands with hunting pieces, th
 Seed: reinforcements are EARNED by earlier choices, never scheduled by the game.
 
 ## Threads
-[[The City Militia]] · [[The Free Companies]] · [[Supply]] · [[Phase Two — Isolation]]
+[[Mechanics]] · [[The City Militia]]

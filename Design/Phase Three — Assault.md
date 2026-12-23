@@ -11,4 +11,4 @@ The waves arrive in earnest. This is the Invicta Part 2 shape: a front line, fla
 Gameplay seed: the full battle game — defense in depth, powder economy, and ground you trade for time.
 
 ## Threads
-[[The Invasion]] · [[Defense in Depth]] · [[The Front Line]] · [[Invicta Part 2]]
+[[Design]] · [[The Front Line]]

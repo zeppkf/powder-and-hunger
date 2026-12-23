@@ -10,4 +10,4 @@ The campaign skeleton, from [[Invicta Part 1]].
 3. **Assault** — escalating waves; each wave answers the thing that stopped the last one.
 
 ## Threads
-[[Defense in Depth]] · [[Supply]] · [[Scale]] · [[Swarm Design]] · [[Invicta Part 1]] · [[Invicta Part 2]] · [[Pillars]]
+[[Design]] · [[Invicta Part 2]]

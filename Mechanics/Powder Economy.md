@@ -11,4 +11,4 @@ Powder is the second army you feed. Every volley is grain, saltpeter and charcoa
 The title is the mechanic: you have the powder, they have the hunger — the game is which runs out first.
 
 ## Threads
-[[Supply]] · [[Pike and Shot]] · [[The First Wave]] · [[FOUNDING]]
+[[Mechanics]] · [[Supply]]

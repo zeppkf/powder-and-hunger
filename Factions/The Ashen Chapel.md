@@ -11,4 +11,4 @@ The 'little bit of religion' the founding allows: a small, stubborn faith of ash
 Seed: the Chapel's bells are a morale system wearing a cassock.
 
 ## Threads
-[[Morale and Rout]] · [[Mood — Grimdark]] · [[The Powder Guild]]
+[[Factions]] · [[Morale and Rout]]

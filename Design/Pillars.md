@@ -12,4 +12,4 @@ Draft — distilled from the founding doc, not yet owner-locked.
 - **Grim, not licensed.** Trench Crusade grit and 40K weight as mood; the world and the swarm are ours.
 
 ## Threads
-[[The Invasion]] · [[Scale]] · [[Swarm Design]] · [[FOUNDING]] · [[Factions]]
+[[Design]] · [[FOUNDING]]

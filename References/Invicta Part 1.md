@@ -9,4 +9,4 @@ What it's for: the invasion as phases (recon/infiltration → isolation → assa
 Lead's notes (2026-12-22, after watching): the dread is arithmetic made visible; the tech gap is the game; the one hard problem is that a documentary runs on inevitability and a game can't — see [[Open Questions]].
 
 ## Threads
-[[The Invasion]] · [[Swarm Design]] · [[Invicta Part 2]] · [[References]]
+[[References]] · [[The Invasion]]

@@ -11,4 +11,4 @@ Open question #1, still John's to call: is this a game you WIN — break the inv
 The two answers make two different games. Win = campaign arc, escalation, a final battle. Hold = scoring by what got out: people, harvest, relics, seed grain.
 
 ## Threads
-[[Open Questions]] · [[Pillars]] · [[Evacuation]] · [[The Invasion]]
+[[Design]] · [[Open Questions]]

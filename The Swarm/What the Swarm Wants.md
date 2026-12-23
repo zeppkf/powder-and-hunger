@@ -11,4 +11,4 @@ Open question: what is the swarm FOR? Hunger is the engine — biomass, land, ev
 Seed: it doesn't hate you. You're not its enemy, you're its harvest. That's colder than hatred.
 
 ## Threads
-[[Swarm Design]] · [[Open Questions]] · [[Adaptation]]
+[[The Swarm]] · [[Open Questions]]

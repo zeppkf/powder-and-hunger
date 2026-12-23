@@ -11,4 +11,4 @@ Seed (carried from the founding): 2.5D, baked sprite look, wide maps, thousands 
 To develop once the design seeds settle.
 
 ## Threads
-[[Scale]] · [[Pillars]] · [[The Map]]
+[[Design]] · [[Scale]]

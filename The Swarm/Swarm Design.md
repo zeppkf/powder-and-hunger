@@ -9,4 +9,4 @@ The enemy is an original creation. Structure borrowed from the invasion document
 Open: what is it *for*? A hunger with a mind behind it, or a force of nature? (Rides on the win-vs-hold question in [[Open Questions]].)
 
 ## Threads
-[[The Invasion]] · [[Scale]] · [[Factions]] · [[Pillars]] · [[Invicta Part 1]]
+[[The Swarm]] · [[Adaptation]]

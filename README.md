@@ -17,4 +17,4 @@ References are mood and structure only. Nothing here uses Games Workshop or Tren
 - `PLAYBOOK.md` — the project-agnostic starter playbook distilled from the previous project's full run: scoping, verification gates, compute, team and session management, decision hygiene, and a day-one checklist.
 
 ## Threads
-[[Home]] · [[FOUNDING]] · [[PLAYBOOK]]
+[[Home]]

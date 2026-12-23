@@ -11,4 +11,4 @@ Armored, deliberate, built from what the first wave learned. Slower, heavier, ai
 Seed: the second wave should feel PERSONAL — it comes at your best unit, your depot, your bridge.
 
 ## Threads
-[[Phase Three — Assault]] · [[The Big Ones]] · [[Adaptation]] · [[Invicta Part 2]]
+[[The Swarm]] · [[The Big Ones]]

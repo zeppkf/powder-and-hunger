@@ -11,4 +11,4 @@ Before the first creature is ever seen, the sky seeds the valley: spores in the 
 Seed mechanic: seeded ground spreads; fighting on it favors the swarm; burning it costs you farmland you needed.
 
 ## Threads
-[[Phase One — Infiltration]] · [[Swarm Design]] · [[The Map]] · [[The Harvest Wardens]]
+[[The Swarm]] · [[Phase One — Infiltration]]

@@ -11,4 +11,4 @@ If the game is about what you save, this is the scoring system: wagons, bells, s
 Seed: evacuation runs THROUGH the war, not after it — the roads are the war.
 
 ## Threads
-[[Win or Hold]] · [[Supply]] · [[Phase Two — Isolation]] · [[Open Questions]]
+[[Mechanics]] · [[Win or Hold]]

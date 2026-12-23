@@ -9,4 +9,4 @@ tags:
 3. **What is the swarm for?** See [[Swarm Design]].
 
 ## Threads
-[[Pillars]] · [[The Invasion]] · [[Swarm Design]] · [[PLAYBOOK]] · [[Home]]
+[[Process]] · [[Win or Hold]]
