@@ -18,3 +18,4 @@ Every owner ruling, dated, in one place. First entries: project founded and Skir
 - **2026-12-23 — Vehicles: YES (John).** They run, but the world is stuck at industrial with only a basis of modern/space-age knowledge — vehicles are scarce, cranky, hard to build.
 - **2026-12-23 — Swarm origin: OPEN (John).** Brainstorm opened in [[Swarm Origins — Brainstorm]]; ruled before any swarm modelling.
 - **2026-12-23 — Craftsmen venerated (John):** makers and inventors are honored as the road back to the old greatness — veneration of achievement, not a machine cult. The Artificers stand with that framing.
+- **2026-12-23 — Scale anchor (John):** a man is 100 px tall at full zoom; all other zooms derive from there. Bakes at 200–300 px, mosaic crush per class.

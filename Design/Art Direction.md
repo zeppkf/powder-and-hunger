@@ -16,5 +16,10 @@ To develop once the design seeds settle.
 - **Ranked proportions:** feudal + industrial are the base (~85%), modern ~10%, relic ~5%. Era shows in silhouette, never in separate palettes — humans share one set of ramps.
 - **Cold light belongs to the relics alone** — one reserved cyan-white used by nothing else: not UI, water, moonlight or swarm.
 
+## Scale anchor (owner-ruled 2026-12-23)
+
+- **A man is 100 px tall on screen at full zoom.** Everything else derives from that anchor: battle zoom ~50 px, wide ~25 px, full-valley carpet view ~12–16 px.
+- Bakes render at 200–300 px so the mosaic has headroom: crush /2–/3 delivers the 100 px full-zoom sprite with the face intact; wider zooms crush further down the same bake. Crush stays a per-class dial (heroes crush least).
+
 ## Threads
 [[Design]] · [[Scale]]
