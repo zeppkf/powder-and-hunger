@@ -1,8 +1,38 @@
 {
   "colorGroups": [
-    {"query": "tag:#type/moc", "color": {"a": 1, "rgb": 14701138}},
-    {"query": "tag:#type/design", "color": {"a": 1, "rgb": 15105570}},
-    {"query": "tag:#type/reference", "color": {"a": 1, "rgb": 5814783}},
-    {"query": "tag:#type/process", "color": {"a": 1, "rgb": 9498256}}
-  ]
+    {
+      "query": "tag:#type/moc",
+      "color": {
+        "a": 1,
+        "rgb": 14701138
+      }
+    },
+    {
+      "query": "tag:#type/design",
+      "color": {
+        "a": 1,
+        "rgb": 15105570
+      }
+    },
+    {
+      "query": "tag:#type/reference",
+      "color": {
+        "a": 1,
+        "rgb": 5814783
+      }
+    },
+    {
+      "query": "tag:#type/process",
+      "color": {
+        "a": 1,
+        "rgb": 9498256
+      }
+    }
+  ],
+  "centerForce": 0.32,
+  "repelForce": 22,
+  "linkForce": 0.55,
+  "linkDistance": 260,
+  "nodeSizeMultiplier": 1.1,
+  "lineSizeMultiplier": 1
 }

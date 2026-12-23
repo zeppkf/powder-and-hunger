@@ -22,3 +22,6 @@ Medieval + early gunpowder vs an alien swarm invasion, at Invicta-documentary sc
 
 ## First open question
 Win or hold? See [[Open Questions]].
+
+## Threads
+[[FOUNDING]] · [[PLAYBOOK]] · [[Design]] · [[Mechanics]] · [[The Swarm]] · [[References]] · [[Process]]

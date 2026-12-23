@@ -15,3 +15,6 @@ References are mood and structure only. Nothing here uses Games Workshop or Tren
 
 - `FOUNDING.md` — the founding doc: the pitch, the references mapped to what each is for, the design translation, the legal line, and the open design questions (starting with: is this a game you win, or a game about how long you hold and what you save?).
 - `PLAYBOOK.md` — the project-agnostic starter playbook distilled from the previous project's full run: scoping, verification gates, compute, team and session management, decision hygiene, and a day-one checklist.
+
+## Threads
+[[Home]] · [[FOUNDING]] · [[PLAYBOOK]]

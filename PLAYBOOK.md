@@ -180,3 +180,6 @@ The dominant defect class on the reference project was not reasoning errors — 
 - [ ] Decision gates posted where answers are produced: Gate 0 claim scan, named-entity rule, totals gate, claim tiers, interview-first
 - [ ] Estimates measured against actuals in like units from the first stage; no inherited correction factor applied unmeasured
 - [ ] First kill tests priced for every unproven direction before any full pass is scoped
+
+## Threads
+[[Home]] · [[Process]] · [[Open Questions]] · [[FOUNDING]]

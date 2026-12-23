@@ -84,3 +84,6 @@ gap-audit consult), and a README.
 4. How much religion, and which faction carries it?
 5. Engine: does the Unity work carry over, or does Blender-first art
    reopen that call too?
+
+## Threads
+[[Home]] · [[Pillars]] · [[The Invasion]] · [[PLAYBOOK]]

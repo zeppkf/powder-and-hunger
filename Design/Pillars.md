@@ -10,3 +10,6 @@ Draft — distilled from the founding doc, not yet owner-locked.
 - **Scale you can see.** The dread is arithmetic made visible: the carpet on the horizon, the counted companies on the plain.
 - **Defense in depth.** Strongpoints, a front line that can bend, flanks that can collapse, reserves that arrive or don't.
 - **Grim, not licensed.** Trench Crusade grit and 40K weight as mood; the world and the swarm are ours.
+
+## Threads
+[[The Invasion]] · [[Scale]] · [[Swarm Design]] · [[FOUNDING]] · [[Factions]]
