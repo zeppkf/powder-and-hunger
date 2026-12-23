@@ -18,7 +18,7 @@ Powder and Hunger design vault — design notes only (no code, no assets).
 - [[Process]] — open questions, decisions, the playbook
 
 ## The pitch in one breath
-Medieval + early gunpowder vs an alien swarm invasion, at Invicta-documentary scale: phased invasion, huge maps, huge armies, and powder-and-food supply as the clock on how long the line holds.
+A lost-tech dark age vs an alien swarm invasion, at Invicta-documentary scale: phased invasion, huge maps, huge armies — feudal mass, foundry guns and unreplaceable relics — with powder, food and relic charge as the clocks on how long the line holds.
 
 ## First open question
 Win or hold? See [[Open Questions]].
