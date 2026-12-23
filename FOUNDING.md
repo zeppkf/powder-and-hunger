@@ -1,6 +1,7 @@
 ---
 title: "Founding doc — medieval gunpowder vs. the swarm (name TBD)"
 tags:
+  - type/design
   - design
   - founding
 created: 2026-12-22

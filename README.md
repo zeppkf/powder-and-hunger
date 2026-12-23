@@ -1,3 +1,9 @@
+---
+title: Readme
+tags:
+  - type/moc
+---
+
 # Powder and Hunger
 
 Medieval armies with early gunpowder — pike, arquebus, early cannon, trenches and fieldworks — defending against an alien swarm invasion at documentary scale. Phased invasion (infiltration, isolation, escalating assault waves), huge maps, huge armies, defense in depth, and powder-and-food supply as the clock on how long the line holds. Grimdark in mood; the world and the swarm are original creations.

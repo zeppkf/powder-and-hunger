@@ -1,6 +1,7 @@
 ---
 title: "The Playbook — starter manual for a new game project"
 tags:
+  - type/process
   - process
   - playbook
 ---
