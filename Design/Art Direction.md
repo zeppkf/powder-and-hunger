@@ -10,5 +10,11 @@ Seed (carried from the founding): 2.5D, baked sprite look, wide maps, thousands 
 
 To develop once the design seeds settle.
 
+## The mismash rule (owner-ruled 2026-12-23, from the Atelier consult)
+
+- **One hand, four heads.** Every object was re-hafted, patched and carried by the same people: the haft is always theirs (ash, rope, timber, leather); only the working end changes era. Cover the head — if the rest still belongs to this valley, it is the mismash; if it belongs to another game, it is soup.
+- **Ranked proportions:** feudal + industrial are the base (~85%), modern ~10%, relic ~5%. Era shows in silhouette, never in separate palettes — humans share one set of ramps.
+- **Cold light belongs to the relics alone** — one reserved cyan-white used by nothing else: not UI, water, moonlight or swarm.
+
 ## Threads
 [[Design]] · [[Scale]]

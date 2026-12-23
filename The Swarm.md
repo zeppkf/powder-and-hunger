@@ -11,6 +11,7 @@ tags:
 [[Home]] · [[Design]]
 
 ## Notes
+- [[Swarm Origins — Brainstorm]] — OPEN: where the swarm comes from (decides its look)
 - [[Swarm Design]]
 - [[What the Swarm Wants]]
 - [[Seedfall]]

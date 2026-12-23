@@ -14,3 +14,7 @@ Every owner ruling, dated, in one place. First entries: project founded and Skir
 - **2026-12-23 — Mass and Relic endorsed (John):** the mass/relic pairing is the doctrine, with the Invicta framing — bodies pin and bleed, elites commit as hammer or scalpel. Logged in [[Mass and Relic]].
 - **2026-12-23 — Powder Economy owner-locked (John):** "I really like this powder economy" — the two-clock system (powder + relic charge) is a locked design pillar.
 - **2026-12-23 — The Artificers endorsed (John):** the relic-repair priesthood faction name and concept stand as written.
+- **2026-12-23 — Eras ranked, owner's proportions (John):** descendants of a far more advanced humanity, knowledge lost. Base = feudal + industrial (~85%); modern ~10%; space-age relics ~5%. (Atelier recommended <1% relic; owner set 5%.)
+- **2026-12-23 — Vehicles: YES (John).** They run, but the world is stuck at industrial with only a basis of modern/space-age knowledge — vehicles are scarce, cranky, hard to build.
+- **2026-12-23 — Swarm origin: OPEN (John).** Brainstorm opened in [[Swarm Origins — Brainstorm]]; ruled before any swarm modelling.
+- **2026-12-23 — Craftsmen venerated (John):** makers and inventors are honored as the road back to the old greatness — veneration of achievement, not a machine cult. The Artificers stand with that framing.
