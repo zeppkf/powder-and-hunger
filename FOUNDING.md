@@ -83,7 +83,7 @@ these (search only — not a trademark clearance):
 - **Musterfall**
 - **Smoke and Swarm**
 
-Repo: private, under `zeppkf`, created the moment the name is picked.
+Repo: under `zeppkf`; created private 2026-12-22, set PUBLIC by the owner 2026-12-23 for login-free phone cloning — flip back to private on his word.
 Seed contents: this doc, the Playbook (final, after the Forge Opus HIGH
 gap-audit consult), and a README.
 
