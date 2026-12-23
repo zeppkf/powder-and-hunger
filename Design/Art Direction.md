@@ -21,5 +21,10 @@ To develop once the design seeds settle.
 - **A man is 100 px tall on screen at full zoom.** Everything else derives from that anchor: battle zoom ~50 px, wide ~25 px, full-valley carpet view ~12–16 px.
 - Bakes render at 200–300 px so the mosaic has headroom: crush /2–/3 delivers the 100 px full-zoom sprite with the face intact; wider zooms crush further down the same bake. Crush stays a per-class dial (heroes crush least).
 
+## Terrain style (owner-ruled 2026-12-23)
+
+- **Invicta-minimal.** The ground is a stage: smooth, broad, sculpted shapes with clean colour zones (mud band, grass, water) and soft large-scale variation only. NO photoreal texture, no grass-tuft noise, no rock/debris scatter.
+- Detail is deliberate and lives in the built things: trench line, stake belts, pines, roads. Fewer objects, more air — Invicta's ground is mostly EMPTY, and the emptiness is the look.
+
 ## Threads
 [[Design]] · [[Scale]]
