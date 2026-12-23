@@ -9,3 +9,12 @@ tags:
 
 ## Threads
 [[Home]] · [[Design]]
+
+## Notes
+- [[Swarm Design]]
+- [[What the Swarm Wants]]
+- [[Seedfall]]
+- [[The First Wave]]
+- [[The Second Wave]]
+- [[The Big Ones]]
+- [[Adaptation]]

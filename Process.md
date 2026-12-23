@@ -10,3 +10,7 @@ tags:
 
 ## Threads
 [[Home]]
+
+## Notes
+- [[Open Questions]]
+- [[Decisions Log]]
