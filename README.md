@@ -6,7 +6,7 @@ tags:
 
 # Powder and Hunger
 
-Medieval armies with early gunpowder — pike, arquebus, early cannon, trenches and fieldworks — defending against an alien swarm invasion at documentary scale. Phased invasion (infiltration, isolation, escalating assault waves), huge maps, huge armies, defense in depth, and powder-and-food supply as the clock on how long the line holds. Grimdark in mood; the world and the swarm are original creations.
+A lost-tech dark age — feudal levies, steam foundries, crude guns and unreplaceable space-age relics, all of it mismatched and dying — defending against an alien swarm invasion at documentary scale. Phased invasion (infiltration, isolation, escalating assault waves), huge maps, huge armies, defense in depth, and powder-and-food supply as the clock on how long the line holds. Grimdark in mood; the world and the swarm are original creations.
 
 **Status:** founding stage — design seed only, no code yet. Project name chosen 2026-12-22 (naming consult: Forge Opus 5.6 HIGH; trademark/domain check still owed before any money is spent on the name).
 

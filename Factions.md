@@ -13,7 +13,7 @@ The defenders first. Per the founding doc: religion mostly absent — maybe a li
 
 ## Notes
 - [[The City Militia]]
-- [[The Powder Guild]]
+- [[The Artificers]]
 - [[The Ashen Chapel]]
 - [[The Harvest Wardens]]
 - [[The Free Companies]]

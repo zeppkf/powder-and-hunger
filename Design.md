@@ -13,6 +13,7 @@ tags:
 [[Home]] · [[Mechanics]] · [[The Swarm]]
 
 ## Notes
+- [[The Mismash]] — the setting lock: four eras of tech, one dying world
 - [[Pillars]]
 - [[The Invasion]]
 - [[Scale]]

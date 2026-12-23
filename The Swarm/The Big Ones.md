@@ -11,4 +11,4 @@ The siege-class bodies. Living battering rams the size of barns, bred to walk th
 Seed: each Big One is a boss fight the whole army plays together.
 
 ## Threads
-[[The Swarm]] · [[Pike and Shot]]
+[[The Swarm]] · [[Mass and Relic]]

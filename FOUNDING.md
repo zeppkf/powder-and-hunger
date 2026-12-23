@@ -1,5 +1,5 @@
 ---
-title: "Founding doc — medieval gunpowder vs. the swarm (name TBD)"
+title: "Founding doc — Powder and Hunger"
 tags:
   - type/design
   - design
@@ -18,6 +18,19 @@ status: seed draft — John's words are the spec; everything else is proposal
 > about a Tyranid invasion. The scale of the map and scale of the armies
 > fighting is what I want. Essentially a recreation of Invicta's video on
 > this, but in a game, and fun, and grimdark.
+
+## Setting lock (John, 2026-12-23 — supersedes the medieval pitch above)
+
+Not pike-and-shot. The world is an **Age of Strife** world (40K's M30 as
+mood reference): mankind once had the stars and lost them. The tech was
+there and the knowledge died — what remains is a **mismash of feudal,
+industrial, modern and space-age tech** in one place: mail and pikes
+beside steam foundries and crude rifles, and above it all a thin layer
+of relic space-age weapons nobody can build, few can repair, and every
+lord kills to own. Post-apocalyptic, but *functional*: kingdoms farm,
+tax, muster and hold walls. The swarm arrives against all of it at
+once — and the relic layer is spent, never replenished. Full note:
+[[The Mismash]].
 
 ## Founding references
 
@@ -41,11 +54,10 @@ status: seed draft — John's words are the spec; everything else is proposal
   up front, a front line that can bend, flanks that can collapse, and
   powder-and-food supply behind everything deciding how long the line can
   hold before it starves.
-- **The tech gap is the game.** Early gunpowder hits like a truck but is
-  slow to reload, finite in supply, and useless in the rain. Pike blocks,
-  arquebus lines behind stakes and trenches, early cannon on the walls,
-  powder smoke hanging over a battlefield miles wide. The swarm does not
-  care about any of that.
+- **The tech gap is the game.** The defenders' own tech is a mismash of
+  eras — blade masses and crude guns they can still make, holding the
+  ground so the relic weapons they *can't* make can fire. Every relic
+  shot is inheritance spent. The swarm does not care about any of that.
 - **Scale is the dread.** A swarm counted in the hundreds of thousands
   against maybe ten thousand defenders and a few hundred cannon. Every
   wave, the swarm adapts to whatever killed it last time.

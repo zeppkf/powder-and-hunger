@@ -15,7 +15,7 @@ tags:
 - [[Supply]]
 - [[Defense in Depth]]
 - [[Powder Economy]]
-- [[Pike and Shot]]
+- [[Mass and Relic]]
 - [[Trenches]]
 - [[Morale and Rout]]
 - [[Evacuation]]
