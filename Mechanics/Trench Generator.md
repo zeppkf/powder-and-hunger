@@ -6,6 +6,6 @@
 
 **Special sections live in a build menu**, hand-placed on the drawn line: mortar pit, bunker, MG nest, and more as the kit grows.
 
-**Overrun trenches come back fouled.** A trench the swarm has held is full of ash — a debuff that lasts some time after retaking it, until it is cleaned out.
+**Overrun trenches come back fouled.** A trench the swarm has held is full of ash — a debuff that lasts some time after retaking it, until it is cleaned out. **Cleaning costs men (owner-locked 2026-12-24): it is slow, exposed shovel work and you SACRIFICE men to do it — the debuff is paid off in bodies and men-hours, not just time.**
 
 Kit families and economy: [[Mechanics/Supply]] era note in the Decisions Log "TRENCH FAMILIES" — C cheapest, A standard but slow, B Artificer-engineers only. Kit modelling: trench-kit-1 (in flight 2026-12-24). Follow-on passes queued: (1) construction animation (digging/placement), (2) special-sections kit (mortar pit, bunker, MG nest).
