@@ -9,3 +9,5 @@ The game plays like grand strategy — HOI4 is the reference:
 - **Zoom is the game.** Zoomed out: units show as **NATO symbols**. Zooming in: each symbol breaks down into its groups — division into brigades, brigades into battalions, battalions into companies, companies into individual soldiers working and fighting by themselves.
 - **Direct control on demand.** The player can take control of squads directly; a squad under direct control detaches from its HQ chain (and re-attaches when released).
 - **Supply lines are real.** The road from the city is the front's lifeline; cut it and the front starves (powder / food / relic-charge clocks, see Mechanics/Supply).
+
+- **Setup phase (owner, 2026-12-24):** a battle starts like Steel Division — before anything moves, the player sets everything up: builds the HQ groups, assigns companies and trucks, positions units and digs in. The fight begins when the setup is done.
