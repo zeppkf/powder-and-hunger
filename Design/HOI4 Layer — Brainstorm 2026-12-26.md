@@ -33,3 +33,20 @@ How it would stage, cheapest first
 4. Commanders, templates, city production — the full loop.
 
 Open question put to John (unanswered): is the HOI4 layer a command layer inside the one big last-stand battle, or a campaign around the battles (multiple sectors, days passing, the city producing between assaults)? Options shown were: inside the battle / campaign around the battles / both, staged.
+
+---
+
+## Addendum 2026-12-26 21:40 PT — John: an AI at HQ, regiment and battalion. Zeppy's structure proposal (awaiting his ruling)
+
+One rule for all three layers: **intent flows down, reports flow up, and every layer thinks on its own clock.**
+
+- **Battalion AI — the fighter.** Thinks in companies, re-decides every few seconds. Assigns each company its stretch of trench, rotates a spent company out for its reserve, calls the local charge, pulls a company back to the next line when its stretch collapses. Its vocabulary is small and physical: hold this stretch, relieve that company, charge now, fall back to line two.
+- **Regiment AI — the coordinator.** Thinks in battalions, re-decides every half-minute or so. Gives each battalion a sector and a job (hold / main effort / reserve), shifts a battalion sideways to plug a gap, sequences the fight — one battalion pins, another assaults. It never touches a company directly; it moves battalions and trusts their AIs.
+- **HQ AI — the battle-reader.** Thinks in regiments, re-decides every few minutes or on a shock (a company shatters, a sector falls). Owns what no regiment owns: the reserve regiment, the mortars, the trucks, the FOB. Decides where the battle is bending, when to commit the reserve, when to spend the barrage, when the whole line falls back. The slowest clock and the biggest picture — and its picture is only as fresh as the reports that reached it, so its orders always lag reality a little. That lag is a feature: it's what real command feels like.
+- **Companies stay molecules.** No fourth AI layer — a company executes through the soldier AI that already exists (cover, suppression, treatment). What a company sends UP is an aggregated report: strength, cohesion state (fresh / pinned / shattered), ammo state, contact. Those reports are the only thing the layers above ever see — the same numbers the NATO zoom shows the player.
+- **Shocks interrupt clocks.** Any layer can be woken early by a catastrophe in its own house; otherwise it sleeps between decisions. Keeps the command AI nearly free next to 6,000 soldiers, and stops order-thrash — a layer that re-decides every second oscillates; one on a clock commits.
+- **Authority rule:** a higher layer can override a lower one, but only on its own clock or a genuine shock. A lower layer always keeps its survival reflexes — a company being overrun falls back without waiting for permission. (An HQ stance like "no step back" can switch that reflex off — as a deliberate, visible order.)
+- **The player sits in any chair.** The structure is identical whether an AI or the player holds a layer: play as HQ and the regiment/battalion AIs execute your intent; grab a battalion and the HQ AI works around you; grab a squad and everything above you is AI. The ENEMY runs the same ladder — their HQ AI is what makes 5,000 men attack as a brigade (pressure points, waves, a reserve) instead of a mob.
+- **Build order: bottom-up.** Battalion AI first (it's the layer that owns charges, rotation and reserves at the scale we're already fighting), then regiment, then HQ. Each layer's orders are only as good as the layer below's ability to carry them out.
+
+Grounding: Battleplan (Slitherine's WW2 RTS, built on this exact pattern) runs the same shape — regiment "translates intent, mostly autonomous", battalion the combat building block, company the smallest autonomous element.
