@@ -1,6 +1,6 @@
 # The HOI4 Layer — Brainstorm (2026-12-26)
 
-Written by Zeppy at John's request in the Dev Team Chat (2026-12-26 20:14 PT), sent to the PM/QA Lead chat the same evening at his order and filed here. NOT the work of a Lead Opus session or consult — no session was launched. Status: brainstorm/interview stage only. OPEN QUESTION (John, unanswered): is this layer (a) a command layer inside the one last-stand battle, (b) a campaign around the battles, or (c) both, staged. No pass, brief or consult until he answers.
+Written by Zeppy at John's request in the Dev Team Chat (2026-12-26 20:14 PT), sent to the PM/QA Lead chat the same evening at his order and filed here. NOT the work of a Lead Opus session or consult — no session was launched. Status: SCOPE ANSWERED by John 2026-12-26 21:38 PT — organization only. Company = the basic molecule; Battalion, Regiment, HQ = pure grouping layers; commanding through the groupings is a basic mechanic in the game. Stage 3 below (map-mode lenses + off-screen sectors) is SCRATCHED. Supply flow, templates, commanders, production (stages 2 and 4) are not in scope for now. Queued as its own pass after soldier-ai-4 (lead sequencing).
 
 Related: [[Grand Strategy Zoom]]
 
