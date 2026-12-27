@@ -52,3 +52,10 @@ One rule for all three layers: **intent flows down, reports flow up, and every l
 - **Build order: bottom-up.** Battalion AI first (it's the layer that owns charges, rotation and reserves at the scale we're already fighting), then regiment, then HQ. Each layer's orders are only as good as the layer below's ability to carry them out.
 
 Grounding: Battleplan (Slitherine's WW2 RTS, built on this exact pattern) runs the same shape — regiment "translates intent, mostly autonomous", battalion the combat building block, company the smallest autonomous element.
+
+## Addendum 2026-12-26 23:00 PT — HQ capacity + org sizes (responsiveness APPROVED by John)
+
+- John approved the responsiveness mechanism: an HQ's size costs responsiveness (staler reports, slower decision clock) instead of a hard cap. HQ capacity = affordability only (HOI4-general-style, ruled 22:56 PT).
+- Org sizes — JOHN'S PROPOSAL (under discussion, not yet locked): Company max 100 men; Battalion max 500; Regiment max 5,000; Division max 10,000; HQ uncapped (affordability + responsiveness).
+- Lead's read (sent to John same evening): the numbers work AS-IS because the responsiveness rule is also the span-of-control governor at every level. Battalion = 5 companies (ideal span). Regiment at max = up to 10 battalions (wide — real regiments run 2–5 battalions; a 5,000-man "regiment" is a real-world brigade's weight, and Powder has no brigade tier, so the regiment absorbs it) — responsiveness prices the width, so standard regiments will settle near 3–4 battalions in practice without a rule forcing it. Division = 2 full regiments or several lean ones. No squad layer: the company AI assigns men directly and can form ad-hoc groups; a formal squad tier adds a sixth AI for nothing.
+- Coherence check against the 2026-12-26 battle: the 1,000 defenders = 2 battalions (10 companies); the 5,000 attackers = exactly one full-strength regiment. Division vs division = 20,000 men total — the DOTS graduation figure already quoted to John.
