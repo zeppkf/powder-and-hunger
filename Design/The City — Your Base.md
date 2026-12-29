@@ -17,7 +17,7 @@ From the first minute the city already has most of what a hive city has — you 
 
 ## More buildings (owner, 2026-12-29)
 - **The Training Camp** — produces **standard and special infantry**, separate from the Conscription Center. The infantry pipeline splits by quality: conscription gives mass (levies); the training camp gives fewer, better men — the standard infantry (guardsmen) and the special infantry (elite/specialist types, roster to be designed). Slower and dearer than the draft, by design.
-- **Hangars** — a building in the set; what it houses (aircraft, vehicles, or both) is open, asked 2026-12-29.
+- **Hangars** — house **both aircraft and vehicles** (owner, 2026-12-29). Vehicles already exist in the design (the T1 Foundry Iron truck; logistics trucks inside HQs) — hangars give them a home, a build point and a maintenance pool. Aircraft are new to the game: air support against the waves is a scarce, heavy asset — the natural owner is Corps' heavy pool, and sorties will need their own design work at the base/command stage. One building, two pools: bays for the trucks and carriers, pads for the aircraft.
 - **Research** — upgrades are unlocked through research. Powder's research stays a short list of concrete, physical upgrades (better powder, plate work, trench works, gun improvements) — never a sprawling tech tree; that restraint is in the founding brainstorm and stands.
 
 Whether the Training Camp, Hangars and Research stand at start or are built during play is part of the base-stage design, not yet ruled.
@@ -28,6 +28,6 @@ When you expand a building, **the city's look changes with it** — growth is so
 ## How it connects
 Production is spent live during the battle (Dec 28 ruling): drafts, companies, steel and shells flow down the supply road — city → trench post → the line — and production output is allocated at Corps (see [[HOI4 Layer — Brainstorm 2026-12-26]], Dec 28 addendum). The base-building layer is where the setup phase's second half lives: grow the city, then hold what it feeds.
 
-**Open (asked 2026-12-29, awaiting John's call):** are Men a flow (recruits per minute; expansion raises the rate), a finite population every draft drains, or a pool that slowly refills? The answer sets the whole defence economy.
+**Men are a FLOW (owner, 2026-12-29):** recruits arrive over time; expanding the Conscription Center raises the rate. There is no population pool to drain — the constraint on the army's size is time and rate, so the defence's pressure comes from the waves outscaling the draft, and from Metal and Powder stocks. The Training Camp flows too, slower: training takes time, and that duration is its natural brake.
 
 Related: [[Powder Economy]] · [[Supply]] · [[The City Militia]] · [[The Artificers]]
