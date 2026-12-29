@@ -1,0 +1,26 @@
+# The City — Your Base
+
+Ruled by John 2026-12-29. The city is not scenery behind the battle — **it is your base, the thing you modify and build from.** It stands 3 km behind the line on the real map, and everything the defence is made of originates here (the standing fiction: nothing spawns at the front).
+
+## The three resources
+- **Metal** — builds things: buildings, trenches, job areas — and partly pays for units (their equipment).
+- **Men** — units. A company recipe is filled with men first.
+- **Powder** — partly pays for units, and is a **consumable**: it is the ammunition. Every volley spends it; when it runs out the guns are sticks (the locked [[Powder Economy]] pillar — powder makeable slowly and badly, relic charge above it spend-only, unchanged).
+
+This three-resource model supersedes the Dec 28 brainstorm's sketch (men/guns/shells/steel): guns and shells are not separate resources — they are what metal and powder become when a unit or a building is paid for.
+
+## The starting city
+From the first minute the city already has most of what a hive city has — you are expanding a living city, not founding one. Three production buildings stand at start, and **all three can be expanded**:
+- **The Mine** — produces Metal. (Lead's working assignment, owner-correctable.)
+- **The Conscription Center** — produces Men: the draft, muster and basic training of levies and guardsmen.
+- **The Factory** — produces Powder, and is what turns Metal into the advanced built things: foundry-steel trench sections (trench type B), unit equipment, building works. The Artificers' house in all but name.
+
+## Expansion is visible
+When you expand a building, **the city's look changes with it** — growth is something you see from the line, not a number on a panel. Working picture (art stages to be designed with the base-building stage): the Mine grows headframes, spoil heaps and pit works; the Factory adds stacks, lit furnaces and sheds; the Conscription Center grows muster yards and barrack rows. Consequence, flagged honestly: every expandable building needs modelled growth stages — that art cost belongs to the base-building stage, after the sim work, per the current priority.
+
+## How it connects
+Production is spent live during the battle (Dec 28 ruling): drafts, companies, steel and shells flow down the supply road — city → trench post → the line — and production output is allocated at Corps (see [[HOI4 Layer — Brainstorm 2026-12-26]], Dec 28 addendum). The base-building layer is where the setup phase's second half lives: grow the city, then hold what it feeds.
+
+**Open (asked 2026-12-29, awaiting John's call):** are Men a flow (recruits per minute; expansion raises the rate), a finite population every draft drains, or a pool that slowly refills? The answer sets the whole defence economy.
+
+Related: [[Powder Economy]] · [[Supply]] · [[The City Militia]] · [[The Artificers]]
