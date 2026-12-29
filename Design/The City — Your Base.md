@@ -13,7 +13,14 @@ This three-resource model supersedes the Dec 28 brainstorm's sketch (men/guns/sh
 From the first minute the city already has most of what a hive city has — you are expanding a living city, not founding one. Three production buildings stand at start, and **all three can be expanded**:
 - **The Mine** — produces Metal. (Lead's working assignment, owner-correctable.)
 - **The Conscription Center** — produces Men: the draft, muster and basic training of levies and guardsmen.
-- **The Factory** — produces Powder, and is what turns Metal into the advanced built things: foundry-steel trench sections (trench type B), unit equipment, building works. The Artificers' house in all but name.
+- **The Factory** — produces Powder and the other advanced things (owner-confirmed 2026-12-29): it turns Metal into foundry-steel trench sections (trench type B), unit equipment, building works. The Artificers' house in all but name.
+
+## More buildings (owner, 2026-12-29)
+- **The Training Camp** — produces **standard and special infantry**, separate from the Conscription Center. The infantry pipeline splits by quality: conscription gives mass (levies); the training camp gives fewer, better men — the standard infantry (guardsmen) and the special infantry (elite/specialist types, roster to be designed). Slower and dearer than the draft, by design.
+- **Hangars** — a building in the set; what it houses (aircraft, vehicles, or both) is open, asked 2026-12-29.
+- **Research** — upgrades are unlocked through research. Powder's research stays a short list of concrete, physical upgrades (better powder, plate work, trench works, gun improvements) — never a sprawling tech tree; that restraint is in the founding brainstorm and stands.
+
+Whether the Training Camp, Hangars and Research stand at start or are built during play is part of the base-stage design, not yet ruled.
 
 ## Expansion is visible
 When you expand a building, **the city's look changes with it** — growth is something you see from the line, not a number on a panel. Working picture (art stages to be designed with the base-building stage): the Mine grows headframes, spoil heaps and pit works; the Factory adds stacks, lit furnaces and sheds; the Conscription Center grows muster yards and barrack rows. Consequence, flagged honestly: every expandable building needs modelled growth stages — that art cost belongs to the base-building stage, after the sim work, per the current priority.
