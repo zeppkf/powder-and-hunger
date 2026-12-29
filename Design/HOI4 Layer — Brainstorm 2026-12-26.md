@@ -2,6 +2,8 @@
 
 Written by Zeppy at John's request in the Dev Team Chat (2026-12-26 20:14 PT), sent to the PM/QA Lead chat the same evening at his order and filed here. NOT the work of a Lead Opus session or consult — no session was launched. Status: SCOPE ANSWERED by John 2026-12-26 21:38 PT — organization only. Company = the basic molecule; Battalion, Regiment, HQ = pure grouping layers; commanding through the groupings is a basic mechanic in the game. Stage 3 below (map-mode lenses + off-screen sectors) is SCRATCHED. Supply flow, templates, commanders, production (stages 2 and 4) are not in scope for now. Queued as its own pass after soldier-ai-4 (lead sequencing).
 
+**UPDATED by the owner 2026-12-28 — see the addendum at the bottom of this note.** The game shape is now an autobattler tower defense against endless hordes; production runs DURING the battle; companies are customizable at 20 men max; the org ladder is rescaled and gains a CORPS layer. The Dec 26 "production/templates not in scope" ruling is superseded for the in-battle forms of both.
+
 Related: [[Grand Strategy Zoom]]
 
 ---
@@ -59,3 +61,56 @@ Grounding: Battleplan (Slitherine's WW2 RTS, built on this exact pattern) runs t
 - Org sizes — JOHN'S PROPOSAL, locked with one adjustment 2026-12-26 23:02 PT: Company max 100 men; Battalion max 500; Regiment max **2,000** (John lowered it from his proposed 5,000); Division max 10,000; HQ uncapped (affordability + responsiveness). Final spans: 5 companies per battalion, 4 battalions per regiment, 5 regiments per division.
 - Lead's read (sent to John same evening): the numbers work AS-IS because the responsiveness rule is also the span-of-control governor at every level. Battalion = 5 companies (ideal span). Regiment at max = up to 10 battalions (wide — real regiments run 2–5 battalions; a 5,000-man "regiment" is a real-world brigade's weight, and Powder has no brigade tier, so the regiment absorbs it) — responsiveness prices the width, so standard regiments will settle near 3–4 battalions in practice without a rule forcing it. Division = 2 full regiments or several lean ones. No squad layer: the company AI assigns men directly and can form ad-hoc groups; a formal squad tier adds a sixth AI for nothing.
 - Coherence check against the 2026-12-26 battle: the 1,000 defenders = 2 battalions (10 companies); the 5,000 attackers = exactly one full-strength regiment. Division vs division = 20,000 men total — the DOTS graduation figure already quoted to John.
+
+---
+
+## Addendum 2026-12-28 — Game shape, production, job buildings, rescaled ladder + Corps (OWNER RULINGS)
+
+Source: John's work emails (19:58 + 21:42 PT) and the PM/QA Lead brainstorm that followed, 2026-12-28 23:29–23:47 PT. Full rulings in [[Decisions Log]].
+
+### The game shape
+Powder and Hunger is an **autobattler tower defense**: the player sets up the defence and runs the city's production while the battle fights itself, against **endless hordes**. The player's hands are the setup, the production spend, the frontlines, and the few heavy command calls — not the moment-to-moment fighting (that was always the soldier AI's). The HQ-vs-HQ 30,000-man battle survives as a **sim stress test / benchmark**, not as the game's shape.
+
+### Production — during the battle
+The Dec 26 brainstorm's stages 2 and 4 return, but as **in-battle** mechanics, not a campaign layer (John, asked directly: "production should be while in the battle"). The city pays a live income — **men, guns, shells, steel** — and the player spends it under fire: replacement drafts to bleeding companies, a fresh company marched in, steel for trench works and repairs, shells for the mortars. Production output lands at Corps (see below) and is allocated down. The quartermaster-under-fire loop is the game's economy; there is no between-battles factory screen in this shape.
+
+### Companies are customizable — 20 men max
+The template idea returns at company level (John: "it would be cool if we can customize it"). The player designs the **company recipe** — how many guardsmen, levies, MG crews, mortar teams — and production must actually build it; an understrength company fights understrength. **Company max is 20 men** (was 100). At 20 a company is a platoon in feel: small enough to know its face, and its job table (below) refills fast.
+
+### Job areas = buildings with jobs
+From John's email: the RimWorld / Prison Architect pattern — assign use by placing job areas on buildings/areas, or let them be created automatically. Owner refinement in the brainstorm: these are **buildings the player builds, which have jobs available in them** ("job areas" stays as the working name). A building can be built (costs production), damaged, overrun, and repaired. **MG nests, trench lines and the HQ spawn automatically**; the rest are built. Seven approved types:
+
+- **MG nest** — crew of 3. (Auto-spawns with the trench.)
+- **Mortar pit** — crew + a runner hauling shells from the ammo point.
+- **Ammo point** — at the trench post; runners carry shells/bullets forward to the line.
+- **Dressing station** — in a dugout; tenders are posted here and the wounded are dragged here. This is what turns drag-and-tend from an errand individual men invent into a system; like Prison Architect rooms, it has requirements (stretchers/space in the zone) to function.
+- **Observation post** — one spotter; ranges the mortars and feeds warnings up the chain.
+- **Dig crew** — extends and repairs trenches; the only job that works *between* positions. When a frontline is ordered forward, the dig crews extend the trench toward it under fire — advancing is a logistics operation, not a mouse drag.
+- **Trench post** — the supply node itself; a small staff keeps it running.
+
+Frontlines are drawn HOI4-style and assigned to formations; the trench system is built under the line, and the buildings' job tables are how the company AI's assignments become *places*. Casualties pull replacements from the company's reserve in priority order — MG crew first, then the line, then runners — and refill speed is where the responsiveness rule becomes visible: companies refill fast, battalions slowly.
+
+### The ladder, rescaled — and a Corps layer
+Owner's reason, in substance: with the old sizes a big defence fields "only two or three divisions max," and that *sounds wrong* — more divisions on the field let the player feel like a field commander even with fewer men. Lead's mechanism note, accepted in the discussion: **the commander feel comes from formation count, not headcount per label** — nobody counts the men inside a division symbol; and performance is governed by total men in contact (~15,000 wall), not by how men are grouped. Cutting company size alone buys no performance; the wave-defence shape is what bounds totals (your army is what production has built so far).
+
+**New ladder (supersedes the 2026-12-26 23:02 sizes):**
+
+| Layer | Max men | Span |
+|---|---|---|
+| Company | 20 | — |
+| Battalion | 80 | 4 companies |
+| Regiment | 320 | 4 battalions |
+| Division | ~1,300 | 4 regiments |
+| **Corps** | ~5,000 | 4 divisions |
+| HQ / Army | uncapped | affordability + responsiveness |
+
+A mid-game defence of ~5,000 men is therefore **4 divisions, 16 regiments, 62 battalions, 250 companies** — an army on the NATO zoom, individual men in the trench zoom. The horde's formations need not be as neat; their divisions can be bigger, sloppier masses.
+
+**What the Corps AI does** (a layer earns its place only by owning decisions no lower layer can make — John's question, answered and approved):
+1. **The reserve.** Divisions commit everything to their own sector; Corps holds the uncommitted force and decides where it goes when a sector cracks.
+2. **Fallback.** Corps sees the whole corps front and owns the call to pull a division back to the secondary line and re-draw sector widths — bending the line instead of breaking it. A division AI cannot make that call about itself.
+3. **The heavy pool.** Artillery, foundry steel and shell stock are Corps property, allocated to the division making the main stand; production output lands at Corps before it is divided.
+
+Where the player sits in the Corps chair, those three calls are the player's — in an autobattler the player wants few, heavy decisions, and these are they. The command ladder is now **HQ > Corps > Division > Regiment > Battalion > Company > the man**, each layer on its own clock, intent down / reports up, shocks interrupt, as established in the addenda above. The enemy runs the same ladder.
+
+**Downstream flag (lead):** the soldier-ai-4 brief's S6 gate numbers were written against 10,000-man divisions; they get re-read under this ladder when reached. For game purposes the div-vs-div 60 fps target now binds at ~1,300 a side, with the horde supplying mass; the 30,000-man figure remains the stress-test ceiling.
