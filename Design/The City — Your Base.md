@@ -17,7 +17,7 @@ From the first minute the city already has most of what a hive city has — you 
 
 ## Industrial Capacity — IC (owner, 2026-12-30)
 
-On top of the dedicated buildings sits **IC: the city's general industrial capacity** — its foundries, workshops and forge-hands, HOI4-style production. IC is a **rate** of build-power the player allocates, not a stockpile (lead default: banked IC would let production be saved up between waves and kill the under-fire tension — owner-correctable).
+On top of the dedicated buildings sits **IC: the city's general industrial capacity** — its foundries, workshops and forge-hands, HOI4-style production. IC is a **rate** of build-power the player allocates, never a stockpile — **production cannot be saved** (owner-confirmed 2026-12-31: banked IC would let production be saved up between waves and kill the under-fire tension).
 
 The model is two tiers: **dedicated buildings** (efficient, single-purpose — the Mine, the Conscription Center, the Factory, the Training Camp) and **raw IC** (the generalist). IC has three uses, and every point of it is a three-way bet:
 
