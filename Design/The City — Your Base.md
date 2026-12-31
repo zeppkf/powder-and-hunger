@@ -15,6 +15,18 @@ From the first minute the city already has most of what a hive city has — you 
 - **The Conscription Center** — produces Men: the draft, muster and basic training of levies and guardsmen.
 - **The Factory** — produces Powder and the other advanced things (owner-confirmed 2026-12-29): it turns Metal into foundry-steel trench sections (trench type B), unit equipment, building works — and **vehicles**: the trucks and carriers are factory-built (owner, 2026-12-29). The Artificers' house in all but name.
 
+## Industrial Capacity — IC (owner, 2026-12-30)
+
+On top of the dedicated buildings sits **IC: the city's general industrial capacity** — its foundries, workshops and forge-hands, HOI4-style production. IC is a **rate** of build-power the player allocates, not a stockpile (lead default: banked IC would let production be saved up between waves and kill the under-fire tension — owner-correctable).
+
+The model is two tiers: **dedicated buildings** (efficient, single-purpose — the Mine, the Conscription Center, the Factory, the Training Camp) and **raw IC** (the generalist). IC has three uses, and every point of it is a three-way bet:
+
+1. **Construction.** Buildings and their expansions are built with IC over time — IC is what "expanding the Mine" actually spends.
+2. **Growth.** IC builds more IC (workshop districts, foundry sheds — visible growth, like the buildings). The snowball lever: capacity spent growing is capacity not feeding tonight's defence, and the wave clock is what prices it.
+3. **Makeshift production.** IC pointed at any dedicated building's job — mining, mustering, powder and factory work — does that job at **quarter effectiveness**. Flex capacity: emergency powder without expanding the Factory, a makeshift muster when the draft is too slow, at a punishing 4× exchange rate.
+
+The player's production game is the allocation: grow (pays later), specialize (pays soon, one thing), or flex (pays now, badly). Dedicated buildings never become obsolete — they are always four times better at their one job than the IC that imitates them.
+
 ## More buildings (owner, 2026-12-29)
 - **The Training Camp** — produces **standard and special infantry**, separate from the Conscription Center. The infantry pipeline splits by quality: conscription gives mass (levies); the training camp gives fewer, better men — the standard infantry (guardsmen) and the special infantry (elite/specialist types, roster to be designed). Slower and dearer than the draft, by design.
 - **Hangars** — **aircraft only** (owner correction, 2026-12-29, superseding the both-pools reading from minutes earlier). Aircraft are new to the game: air support against the waves is a scarce, heavy asset — the natural owner is Corps' heavy pool, and sorties will need their own design work at the base/command stage. **Vehicles are the Factory's** (owner, same turn): the Factory builds the trucks and carriers — fittingly, the truck of record is the T1 *Foundry Iron*. No separate vehicle building; vehicles in the field live with their HQs as already designed.
