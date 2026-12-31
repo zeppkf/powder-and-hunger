@@ -145,3 +145,17 @@ Teardown of the mod's 2017 ancestor: the whole mod is **31 define overrides + 6 
 - **A documented reversal:** versions 4–11 ran whole-war posture ladders; v12 *deleted* them because whole-army ratios "made every army group act the same." The fork now retunes per-front logic and keeps its own plans only for rests, crises and pocket-killing. **Per-sector judgment, not whole-army posture** — the same shape as our layers thinking on their own clocks with local reports.
 
 **The lesson for our layers:** a Division/Corps AI is a tuning table of priorities, thresholds and abort rules over dumb unit AI, plus a thin state-tracking layer (front balance, pockets, crises) that decides which named play is live — cheap to build, and the design work is choosing and playtesting the numbers (expect drift; the mod's did). This is the implementation shape for the plays in [[The Trench System]] and for the Corps reserve/fallback calls above. Fork files + inventory: `~/workspace/tmp/frontline-ai-mod/current-fork/`.
+
+### Applied lessons for Powder (lead synthesis, 2026-12-30 — owner-approved to keep; Opus 5.6 medium consult commissioned the same night to stress-test them and translate the numbers before the command pass)
+
+1. **Per-sector judgment beats army-wide posture** (their v12 reversal) — no global aggression dial; layers judge their own sector on their own clocks.
+2. **The abort number is the most valuable number.** Every play/layer gets a quit condition as a tuned ratio + time. Existential for us: the horde is endless, our men are a flow — feeding a lost bay loses the war of rates.
+3. **Assignment fit outweighs headcount** — man-to-position scoring (firing step, nests, runner jobs) weighted hard; a smaller company in the right bays beats a bigger one smeared.
+4. **Entrenchment = time converted to strength** — dig depth and time-in-position as a real multiplier; makes the setup phase, dig crews, and early-wave pressure matter.
+5. **Don't over-pin** (hold fraction fell 0.2 → 0.1) — most of the line must be able to shift; the Corps reserve stays genuinely uncommitted.
+6. **A thin brain of named sector states** (stable / bending / cracking / breaking) computed from reports the sim already produces; plays key off states.
+7. **Doomed plays die on the drawing board** — launch thresholds, so the AI never spends the player's army on a counterattack that scores badly in a sector he isn't watching.
+8. **Green troops get a work-up** — fresh levy companies stage behind the reserve line before first commitment (they arrive as a flow; it costs one rule). The horde doesn't bother — the asymmetry is the point.
+9. **Tables stay per-layer; tune one at a time** — the fork's scope crept to 434 defines game-wide, where nothing can be attributed. Ours stay owned by layer.
+
+Lead's build-first three, if the command pass were briefed tomorrow: **abort numbers, sector states, assignment-fit weights.** Honest limit: the fork's *values* don't transfer (HOI4 combat is abstract; ours is per-man physical, real-time, flow-fed) — the *architecture* transfers: weights + thresholds + named states + plays with aborts.
