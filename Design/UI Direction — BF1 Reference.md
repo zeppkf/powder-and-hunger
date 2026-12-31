@@ -26,6 +26,17 @@ Translated to Powder, inside the BF1 language above (thin lines, quiet chrome �
 - The enemy's org layer shows only what has been scouted — observation posts and contact reveal their chain the way ours is simply known.
 - **The HQs are local (owner, 2026-12-30).** Every node is a physical place on our one map, not an abstract marker: a battalion's HQ is its command group behind its own sector, the trench post is the physical supply node (already ruled), Corps HQ sits further back, HQ at the city. The zoomed-out nodes stand where those HQs actually are, and the link lines run over the real routes reports travel — the road and the communication trenches. An HQ can therefore be *found, shelled, and overrun* where it sits; the org view is terrain, not overlay.
 
+## The command tree panel (owner, 2026-12-30)
+
+Owner direction: **a side menu, Paradox-style in structure, BF1 in aesthetic — a command-structure tree where you produce the skeleton**: Company > Battalion > Regiment > Division > Corps, built and edited as a tree. This is the group-first ruling's interface ([[HOI4 Layer — Brainstorm 2026-12-26]], Dec 30 addendum): the tree panel is where skeletons are born.
+
+- **One chart, two projections.** The tree and the zoomed-out org layer on the map are the same object. Build or edit in the tree and the map's nodes and link lines update; select a node on the map and the tree expands to it; select in the tree and the camera can jump to that HQ's physical location (HQs are local — above).
+- **A node row carries:** the formation's name and level mark, its sector, its state (from the sector-state flags), and above all its **fill bar — current strength against desired composition**. A skeleton is a promise; the bar is the promise being kept. A hollowed-out formation reads hollow in the tree exactly as on the map.
+- **Producing the skeleton:** add a child slot under any node (a new company under a battalion, a new battalion under a regiment), set its desired composition (company recipes at the bottom level), and it exists immediately at 0% — on the tree, on the map, under orders.
+- **Who eats first is tree order.** Within a parent, the order of children is the production-allocation priority — no separate priority screen. Drag to reorder.
+- **The Corps pool lives here too:** unattached companies and survivors collect under Corps; dragging one into a skeleton slot attaches it (the reattachment friction cost shows before you confirm).
+- BF1 discipline applies: the panel is edge-anchored, slides over the deploy map rather than replacing it, thin uppercase type, quiet chrome — a Paradox tree wearing BF1's clothes, not Paradox's.
+
 ## What we do not take
 FPS furniture with no strategy meaning: weapon slots, revive prompts, ticket counters as such. If an element exists in BF1 because a man is holding a gun, it does not come across; if it exists because a commander needs to read a battle at a glance, it does.
 
