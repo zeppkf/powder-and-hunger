@@ -4,7 +4,9 @@ Written by Zeppy at John's request in the Dev Team Chat (2026-12-26 20:14 PT), s
 
 **UPDATED by the owner 2026-12-28 — see the addendum at the bottom of this note.** The game shape is now an autobattler tower defense against endless hordes; production runs DURING the battle; companies are customizable at 20 men max; the org ladder is rescaled and gains a CORPS layer. The Dec 26 "production/templates not in scope" ruling is superseded for the in-battle forms of both.
 
-Related: [[Grand Strategy Zoom]]
+**UPDATED 2026-12-30 — see the addendum at the very bottom.** HOI3 OOB research + the HOI4 Frontline AI mod's doctrine filed as command-pass reference; the trench system got its own note ([[The Trench System]]). The Dec 23 note *Grand Strategy Zoom* was removed as superseded the same day (its chain ran through brigades, which no longer exist; its live content — everything from the city, setup phase, NATO zoom, supply lines — is carried by [[The City — Your Base]], this note, and [[UI Direction — BF1 Reference]]).
+
+Related: [[The Trench System]] · [[The City — Your Base]]
 
 ---
 
@@ -114,3 +116,27 @@ A mid-game defence of ~5,000 men is therefore **4 divisions, 16 regiments, 62 ba
 Where the player sits in the Corps chair, those three calls are the player's — in an autobattler the player wants few, heavy decisions, and these are they. The command ladder is now **HQ > Corps > Division > Regiment > Battalion > Company > the man**, each layer on its own clock, intent down / reports up, shocks interrupt, as established in the addenda above. The enemy runs the same ladder.
 
 **Downstream flag (lead):** the soldier-ai-4 brief's S6 gate numbers were written against 10,000-man divisions; they get re-read under this ladder when reached. For game purposes the div-vs-div 60 fps target now binds at ~1,300 a side, with the horde supplying mass; the 30,000-man figure remains the stress-test ceiling.
+
+---
+
+## Addendum 2026-12-30 — HOI3 OOB research + Frontline AI doctrine (owner-reviewed)
+
+Owner sent the HOI3 material from work and reviewed the lead's research the same night; filed here as command-pass reference. Design stays parked behind the sim line (2026-12-29 priority).
+
+### What HOI3's command structure actually does (HOI3 wiki, *Command structure* + *Command organization strategy*)
+
+- Chain: Division → Corps → Army → Army Group → Theatre, max 5 subordinates per HQ. Every level's commander skill does a **different job**: division = combat efficiency, corps = reserve entry, army = organization, army group = supply consumption, theatre = coordination/stacking. The pattern worth stealing: **a layer earns its existence by owning one job** — the same test our Corps passed (reserve / fallback / heavy pool).
+- **Traits cascade down and halve per level** (division 100%, corps 50%, army 25%, army group 12.5%, theatre 6.25%). Commander placement is therefore a real tradeoff: full strength on few men, or a fraction of it on thousands.
+- **HQs are physical units with a radio range.** Out of range = the link degrades and the formation fights worse; HQs are themselves weak in combat. Our version of the same teeth: distance from HQ taxes the decision clock (extends the responsiveness rule), and an overrun HQ leaves its formation on its last orders until the city sends a replacement.
+- **Stance inherits downward** from the nearest level that has one set — the mechanic under our ruled stance orders (e.g. "no step back").
+- **Reorganization has a cost:** changing a divisional leader halves the unit's organization. Our analog: reattaching formations mid-battle shouldn't be free — friction is what makes the chart a commitment.
+- **Green-flag AI lessons** (*Military AI and human control*): ≤1 objective per corps or the AI confuses itself; automated formations ignore each other; a higher AI second-guesses and can panic; automation exploits breakthroughs but can't create them; unattended in a grind it bleeds manpower. Filed again under [[The Trench System]] (why tactics are named plays with abort conditions).
+- **The warning:** HOI3's hand-built OOB is famously the worst chore in the game, and HOI4 deleted it for that reason. Our chart fills itself (production lands at Corps, job tables refill automatically); the player edits at the margins — commanders, attachments, stances — and never assembles it by hand.
+
+**Open question (owner's to call when the command pass is briefed):** commanders as named individuals with traits (HOI3-style) vs abstract officer quality per formation vs named only at Division/Corps.
+
+### Frontline AI (HOI4 mod) — the doctrine is a tuning table
+
+Teardown of the mod's 2017 ancestor (the current fork's files were unreachable from the VM; see Decisions Log 2026-12-30): the whole mod is **31 define overrides + 6 strategy plans** — no new AI code. "Thinking in fronts" is the engine's assignment math re-weighted: main-enemy front 20 (vanilla 10), easy fronts under-fed, 20% of a front pinned as holders, bad combats re-evaluated after 3 hours, plans below 0.2 value never execute, anti-crowding 50, terrain weight 20, supply weight 15.5, offensives as hard precondition gates.
+
+**The lesson for our layers:** a Division/Corps AI is a small table of priorities, thresholds and abort rules over dumb unit AI — cheap to build, and the design work is choosing and playtesting the numbers (the mod's own main-front weight drifted 10 → 30 → 20 across versions). This is the implementation shape for the plays in [[The Trench System]] and for the Corps reserve/fallback calls above.

@@ -21,4 +21,4 @@ FPS furniture with no strategy meaning: weapon slots, revive prompts, ticket cou
 ## Where it lands
 UI work belongs with the command pass and the first-playable stage; this reference is filed now so the drawing stage (S5) and everything after inherits it. It changes no running sim work.
 
-Related: [[Art Direction]] · [[Grand Strategy Zoom]] · [[Animation and Effects Standards]]
+Related: [[Art Direction]] · [[HOI4 Layer — Brainstorm 2026-12-26]] · [[Animation and Effects Standards]]
