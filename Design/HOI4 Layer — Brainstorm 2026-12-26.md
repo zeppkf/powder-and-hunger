@@ -159,3 +159,15 @@ Teardown of the mod's 2017 ancestor: the whole mod is **31 define overrides + 6 
 9. **Tables stay per-layer; tune one at a time** — the fork's scope crept to 434 defines game-wide, where nothing can be attributed. Ours stay owned by layer.
 
 Lead's build-first three, if the command pass were briefed tomorrow: **abort numbers, sector states, assignment-fit weights.** Honest limit: the fork's *values* don't transfer (HOI4 combat is abstract; ours is per-man physical, real-time, flow-fed) — the *architecture* transfers: weights + thresholds + named states + plays with aborts.
+
+---
+
+## Addendum 2026-12-30 (late) — Group first: skeletons (OWNER RULING)
+
+John's egg-or-chicken question — do you get the units first, or make the group first and produce into it? — is ruled: **group first.**
+
+- A formation is created as a **skeleton**: name, place in the ladder, desired composition, sector. It exists on the org view from creation, at whatever strength it currently has — including zero. A paper formation can hold a plan; a 30% formation holds its sector at 30%.
+- **Production fills skeletons.** Companies are built to their recipes and allocated into open slots — this is the mechanism underneath "production output lands at Corps and is allocated down" (Dec 28 addendum). Fresh companies march from the gate straight to their parent formation; reinforcement is automatic, and the player's real decision is *which skeleton eats first*.
+- **Orders precede men.** HQ/division orders (sector, stance, plays when they land) are given to the skeleton and execute at current strength. The setup phase is therefore drawing the army you intend to have; the battle is watching the skeletons fill while they fight short — the quartermaster-under-fire loop, made structural.
+- **Exception path:** survivors of a shattered formation, and companies built unattached, collect in a **Corps pool** and are attached into skeletons by the player or the Corps AI — with reattachment friction (the HOI3 reorganization cost from the Dec 30 addendum), so attaching is a decision, not a reflex.
+- Consistency note: the company recipe was already group-first (a template production builds into, fighting understrength while filling). This ruling extends that one pattern up the whole ladder — every level is a promise the city keeps at a rate.
