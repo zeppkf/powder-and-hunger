@@ -24,6 +24,7 @@ Translated to Powder, inside the BF1 language above (thin lines, quiet chrome �
 - The chain has real geography here: the city and HQ at the rear, 3 km of road, the trench system at the front. The org layer IS the supply/responsibility map.
 - **Link lines can carry state:** a fresh link (recent reports) drawn solid, a stale one fading or dashed — the responsiveness rule (distance and size tax report freshness) becomes something the player *sees*, not a hidden number.
 - The enemy's org layer shows only what has been scouted — observation posts and contact reveal their chain the way ours is simply known.
+- **The HQs are local (owner, 2026-12-30).** Every node is a physical place on our one map, not an abstract marker: a battalion's HQ is its command group behind its own sector, the trench post is the physical supply node (already ruled), Corps HQ sits further back, HQ at the city. The zoomed-out nodes stand where those HQs actually are, and the link lines run over the real routes reports travel — the road and the communication trenches. An HQ can therefore be *found, shelled, and overrun* where it sits; the org view is terrain, not overlay.
 
 ## What we do not take
 FPS furniture with no strategy meaning: weapon slots, revive prompts, ticket counters as such. If an element exists in BF1 because a man is holding a gun, it does not come across; if it exists because a commander needs to read a battle at a glance, it does.
