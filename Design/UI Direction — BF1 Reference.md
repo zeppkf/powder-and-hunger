@@ -15,6 +15,16 @@ Thin geometric sans-serif, uppercase, wide letter-spacing. White text on almost 
 - **The in-battle HUD is discipline, not furniture.** Objective banner top-centre ("DEFEND THE SECTOR" → ours: the current order — HOLD THE LINE, WAVE 7 INCOMING), circular minimap bottom-left, everything else small and edge-anchored. Our analogs: selected formation's companies and job-table state bottom-left (their squad list), production stock and income bottom-right (their ammo counter). Nothing floats over the fighting.
 - **The menus are the front-end standard.** Thin top nav, big quiet type, image cards over a blurred battlefield. Our setup and company-designer screens follow this: the company recipe presented as clean cards, never spreadsheet chrome.
 
+## The zoomed-out org layer (owner, 2026-12-30 — HOI3 OOB map)
+
+Owner-supplied screenshot filed in References: [[HOI3 OOB — Zoomed-Out Org View.png]]. John's direction: at full zoom-out the command view should look like this — **"not exactly the same, but the organization levels."** What transfers is the org chart drawn ON the map: the theatre/army HQ sits deep in the rear, each level below it steps toward the front (army group → army → corps → division), every HQ a node, and **link lines draw the reporting chain** — solid blue for the selected HQ's links, dashed for subordinate links — with the fighting units clustered as small counters along the front itself. You read the whole army's skeleton at a glance: who reports to whom, where the chain is long, where it's thin.
+
+Translated to Powder, inside the BF1 language above (thin lines, quiet chrome — not HOI3's chunky counters):
+- Our ladder is HQ → Corps → Division → Regiment → Battalion, with companies as the front-line counters. One valley, one army: far fewer nodes than the screenshot's continent — the readability transfers, the density doesn't, and shouldn't.
+- The chain has real geography here: the city and HQ at the rear, 3 km of road, the trench system at the front. The org layer IS the supply/responsibility map.
+- **Link lines can carry state:** a fresh link (recent reports) drawn solid, a stale one fading or dashed — the responsiveness rule (distance and size tax report freshness) becomes something the player *sees*, not a hidden number.
+- The enemy's org layer shows only what has been scouted — observation posts and contact reveal their chain the way ours is simply known.
+
 ## What we do not take
 FPS furniture with no strategy meaning: weapon slots, revive prompts, ticket counters as such. If an element exists in BF1 because a man is holding a gun, it does not come across; if it exists because a commander needs to read a battle at a glance, it does.
 
