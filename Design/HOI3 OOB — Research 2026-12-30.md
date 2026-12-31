@@ -44,6 +44,29 @@ Differs:
 
 HOI3's chore: the player assembles the OOB by hand. Our chart must fill itself (production allocation + job-table refills are already automatic by ruling); the player only edits at the margins — commanders, attachments, stances. Import the structure, not the spreadsheet burden.
 
+## Addendum — HOI4 "Frontline AI" mod (researched 2026-12-30, lead's follow-up)
+
+Better Mechanics: Frontline AI | Updated (Steam Workshop id 2984937408; maintained fork of the classic Frontline AI mod). Read firsthand from its Workshop page. Status: research, not rulings.
+
+Thesis, in the mod's own words: "Vanilla AI doesn't lose wars because of stats. It loses them because it can't think in fronts." The whole mod is define tuning + AI scripts — explicitly NO stat buffs, combat cheats, or hard-scripted outcomes. Difficulty comes from priorities.
+
+What it makes the AI do:
+- Judge each front on its own: aggressive where stronger, careful where outnumbered; worn-out divisions stop attacking; losing battles are called off early.
+- Track states taken/lost per front; slipping fronts get reinforced; quiet fronts are held with less so decisive fronts get more.
+- Rest and regroup after an offensive; a shrinking army stops optional offensives until it recovers; no feeding divisions into a pocket about to close; punish overextension.
+- Prioritize primary fronts over side shows; defend ports/VPs/coasts with held-back reserves; weak divisions to garrison duty.
+- Assign divisions by terrain suitability; low-supply theaters get lower priority.
+- Known engine limit worth noting: stances are per enemy front, not per army group.
+
+Mapping to Powder (brainstorm):
+- The FRONT is the object our Division/Corps layers should think in — a formation owns a stretch of line and judges its local balance. Validates the layered design: smarts in the layers, soldier AI stays simple.
+- "Slipping sectors get the reserves, quiet sectors get thinned" is a concrete allocation rule for the Corps reserve (its ruled job #1) instead of a vibe.
+- "Call off losing fights early / don't feed a closing pocket" is the fallback trigger (Corps job #2): fall back to the secondary line while it's a withdrawal, not a rout.
+- Held-back reserves for the critical points = a city/gate defense reserve that never commits to the line; weak companies to garrison duty at job buildings.
+- Terrain-suitability assignment meets customizable companies: MG-heavy recipes to open-ground sectors, etc.
+- The swarm mind should win the same way — by front priorities, not hidden buffs (our standing honesty standard for AI difficulty).
+- Geometry differs: HOI4 fronts are province chains between two maneuvering armies; ours is a defensive arc + depth (line, secondary line, city) against waves. The doctrine transfers, the geometry doesn't.
+
 ## Open fork (asked John 2026-12-30, unanswered at filing)
 
 Commanders as named individuals with traits the player assigns (HOI3-style) vs abstract officer quality per formation vs named only at Division/Corps and abstract below.
